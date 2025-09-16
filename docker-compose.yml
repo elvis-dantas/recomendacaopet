@@ -1,0 +1,11 @@
+version: '3.9'
+
+services:
+  recomendador-pet:
+    build: .
+    container_name: recomendador-pet
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    restart: always
