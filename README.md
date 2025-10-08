@@ -1,88 +1,56 @@
 # 🐾 Sistema de Recomendação de Produtos Personalizados para Pets com Inteligência Artificial
 
-Este projeto tem como objetivo desenvolver um **sistema de recomendação inteligente** voltado ao mercado **PET**, utilizando **técnicas de Machine Learning e Inteligência Artificial (IA)** para sugerir produtos e serviços personalizados de acordo com o perfil e comportamento dos clientes.
+Este projeto tem como objetivo desenvolver um **sistema de recomendação inteligente** voltado ao mercado **PET**, utilizando **Machine Learning** com a biblioteca **Scikit-Surprise** para sugerir produtos e serviços personalizados conforme o perfil e comportamento dos clientes.
 
 ---
 
 ## 🎯 Objetivo
 
-Desenvolver um **modelo de recomendação** que forneça sugestões de produtos e serviços personalizados para pets, considerando o histórico de compras e o comportamento dos usuários, com foco em melhorar a **experiência de compra**, **fidelização de clientes** e **otimização de vendas**.
+Desenvolver um **modelo de recomendação colaborativo** que forneça sugestões personalizadas de produtos e serviços PET, com base em dados históricos de compras e preferências dos usuários.  
+O foco é aprimorar a **experiência de compra**, **fidelização de clientes** e **eficiência nas vendas**.
 
 ---
 
 ## 📚 Contexto
 
-Com o crescimento do e-commerce e o aumento expressivo do mercado PET no Brasil, a personalização tornou-se um diferencial competitivo. Grandes empresas como **Amazon** e **Netflix** já utilizam sistemas de recomendação para aprimorar a experiência dos usuários — e este projeto visa aplicar essa tecnologia ao **segmento PET**, ainda pouco explorado nesse contexto.
+O crescimento do e-commerce impulsionou o uso de sistemas de recomendação, especialmente em grandes empresas como **Amazon** e **Netflix**.  
+Entretanto, o **setor PET** ainda é pouco explorado nesse aspecto, oferecendo uma oportunidade de aplicar **Inteligência Artificial** para criar experiências mais personalizadas e eficazes no relacionamento com o cliente.
 
 ---
 
 ## ⚙️ Metodologia
 
 1. **Levantamento teórico** sobre Inteligência Artificial, Machine Learning e sistemas de recomendação.  
-2. **Pesquisa aplicada** sobre os algoritmos **Apriori** e **ALS (Alternating Least Squares)**.  
-3. **Coleta e tratamento de dados** de um dataset PET (base de dados de produtos e serviços).  
-4. **Implementação do modelo** em Python, utilizando bibliotecas de IA e análise de dados.  
-5. **Testes de desempenho e acurácia** com métricas quantitativas (MAE, MSE, RMSE, R²).  
-6. **Avaliação qualitativa** por meio de testes práticos e feedback de usuários simulados.  
+2. **Estudo de algoritmos da biblioteca Scikit-Surprise**, com foco em métodos colaborativos (User-Based e Item-Based Filtering).  
+3. **Coleta e tratamento de dados** de um dataset de produtos PET (compras e avaliações).  
+4. **Treinamento de modelos de recomendação** utilizando técnicas de filtragem colaborativa e fatoração de matrizes.  
+5. **Avaliação de desempenho** com métricas de predição e recomendação.  
 
 ---
 
 ## 🧠 Tecnologias Utilizadas
 
-- **Python 3.12+**
-- **Pandas** – Manipulação e limpeza de dados  
-- **NumPy** – Operações matemáticas e vetorização  
-- **Matplotlib / Seaborn** – Visualização de dados  
-- **Scikit-learn** – Modelagem e métricas  
-- **TensorFlow / PySpark (ALS)** – Treinamento de modelos de recomendação  
-- **Apriori** – Associação de itens e regras de recomendação  
-- **Jupyter Notebook / Google Colab** – Ambiente de desenvolvimento  
-
----
-# 🐾 Sistema de Recomendação de Produtos Personalizados para Pets com Inteligência Artificial
-
-Este projeto tem como objetivo desenvolver um **sistema de recomendação inteligente** voltado ao mercado **PET**, utilizando **técnicas de Machine Learning e Inteligência Artificial (IA)** para sugerir produtos e serviços personalizados de acordo com o perfil e comportamento dos clientes.
+- **Python 3.12+**  
+- **Pandas** – manipulação e limpeza de dados  
+- **NumPy** – operações numéricas e matrizes  
+- **Matplotlib / Seaborn** – visualização de dados  
+- **Scikit-Surprise** – construção e avaliação de sistemas de recomendação  
+- **Scikit-learn** – métricas e validação de modelos  
+- **Jupyter Notebook / Google Colab** – ambiente de desenvolvimento  
 
 ---
 
-## 🎯 Objetivo
+## 🧩 Algoritmos de Recomendação
 
-Desenvolver um **modelo de recomendação** que forneça sugestões de produtos e serviços personalizados para pets, considerando o histórico de compras e o comportamento dos usuários, com foco em melhorar a **experiência de compra**, **fidelização de clientes** e **otimização de vendas**.
+Os principais algoritmos da **Scikit-Surprise** utilizados neste projeto são:
 
----
+- **SVD (Singular Value Decomposition)** – fatoração de matrizes para prever notas/avaliações faltantes.  
+- **KNNBasic / KNNWithMeans** – filtragem colaborativa baseada em similaridade entre usuários ou itens.  
+- **BaselineOnly** – modelo simples para comparação de baseline.  
 
-## 📚 Contexto
-
-Com o crescimento do e-commerce e o aumento expressivo do mercado PET no Brasil, a personalização tornou-se um diferencial competitivo. Grandes empresas como **Amazon** e **Netflix** já utilizam sistemas de recomendação para aprimorar a experiência dos usuários — e este projeto visa aplicar essa tecnologia ao **segmento PET**, ainda pouco explorado nesse contexto.
-
----
-
-## ⚙️ Metodologia
-
-1. **Levantamento teórico** sobre Inteligência Artificial, Machine Learning e sistemas de recomendação.  
-2. **Pesquisa aplicada** sobre os algoritmos **Apriori** e **ALS (Alternating Least Squares)**.  
-3. **Coleta e tratamento de dados** de um dataset PET (base de dados de produtos e serviços).  
-4. **Implementação do modelo** em Python, utilizando bibliotecas de IA e análise de dados.  
-5. **Testes de desempenho e acurácia** com métricas quantitativas (MAE, MSE, RMSE, R²).  
-6. **Avaliação qualitativa** por meio de testes práticos e feedback de usuários simulados.  
+Esses métodos permitem gerar recomendações precisas com base em padrões de comportamento e preferências compartilhadas entre usuários.
 
 ---
-
-## 🧠 Tecnologias Utilizadas
-
-- **Python 3.12+**
-- **Pandas** – Manipulação e limpeza de dados  
-- **NumPy** – Operações matemáticas e vetorização  
-- **Matplotlib / Seaborn** – Visualização de dados  
-- **Scikit-learn** – Modelagem e métricas  
-- **TensorFlow / PySpark (ALS)** – Treinamento de modelos de recomendação  
-- **Apriori** – Associação de itens e regras de recomendação  
-- **Jupyter Notebook / Google Colab** – Ambiente de desenvolvimento  
-
----
-
-## 🗂️ Estrutura do Projeto
-
 
 ---
 
@@ -93,54 +61,28 @@ Com o crescimento do e-commerce e o aumento expressivo do mercado PET no Brasil,
    git clone https://github.com/seu-usuario/sistema-recomendacao-pets.git
    cd sistema-recomendacao-pets
 python -m venv venv
-source venv/bin/activate  # (Linux/Mac)
-venv\Scripts\activate     # (Windows)
+source venv/bin/activate  # Linux/Mac
+venv\Scripts\activate     # Windows
 pip install -r requirements.txt
+📈 Avaliação dos Modelos
 
-python -m venv venv
-source venv/bin/activate  # (Linux/Mac)
-venv\Scripts\activate     # (Windows)
-pip install -r requirements.txt
+O desempenho dos modelos é avaliado com métricas quantitativas:
 
-📈 Avaliação e Resultados Esperados
+RMSE (Root Mean Squared Error)
 
-O modelo será avaliado de duas formas:
+MAE (Mean Absolute Error)
 
-Quantitativa:
+Precision@K / Recall@K – precisão e revocação das recomendações
 
-MAE (Erro Absoluto Médio)
+Essas métricas indicam a qualidade das previsões e o grau de relevância das recomendações oferecidas pelo sistema.
 
-MSE (Erro Quadrático Médio)
+📊 Resultados Esperados
 
-RMSE (Raiz do Erro Quadrático Médio)
+Recomendação de produtos PET personalizados com alta acurácia.
 
-R² (Coeficiente de Determinação)
+Aumento da satisfação e fidelização dos clientes.
 
-Qualitativa:
-
-Feedback de usuários simulados
-
-Análise de utilidade prática
-
-Testes de recomendação com diferentes perfis
-
-Resultados esperados:
-
-Recomendações mais assertivas;
-
-Melhoria na experiência do cliente;
-
-Potencial de aumento nas vendas e fidelização.
-
-🧩 Próximas Etapas
-
-Coleta de novos dados PET;
-
-Implementação de interface interativa;
-
-Integração com banco de dados online;
-
-Avaliação em ambiente real de e-commerce.
+Aplicabilidade prática em e-commerce e pet shops virtuais.
 
 👨‍💻 Autor
 
@@ -151,5 +93,7 @@ Elvis Felix Dantas
 
 🏷️ Palavras-chave
 
-Sistema de Recomendação Machine Learning Aprendizado Não Supervisionado Apriori ALS Python Pandas Pets
+Sistema de Recomendação Scikit-Surprise Filtragem Colaborativa Machine Learning Python Pandas Pets
+
+## 🗂️ Estrutura do Projeto
 
