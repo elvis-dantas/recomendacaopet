@@ -58,7 +58,7 @@ Esses métodos permitem gerar recomendações precisas com base em padrões de c
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/sistema-recomendacao-pets.git
+   git clone https://github.com/elvis-dantas/sistema-recomendacao-pets.git
    cd sistema-recomendacao-pets
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
@@ -88,8 +88,8 @@ Aplicabilidade prática em e-commerce e pet shops virtuais.
 
 Elvis Felix Dantas
 📘 Pós-Graduação em Data Science – FIPP (2025)
-📧 [adicione seu e-mail profissional]
-🔗 GitHub: github.com/seu-usuario
+📧 [elvisfdantas@hotmail.com]
+🔗 GitHub: github.com/elvis-dantas
 
 🏷️ Palavras-chave
 
